@@ -1,0 +1,193 @@
+/* تنسيقات عامة */
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #efebda;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    direction: rtl; 
+    
+   
+}
+
+.navbar {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    background-color: #600a0a;
+    padding: 10px 20px;
+    color: #efebda;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-left: 10px; 
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    display: flex; /* Flexbox */
+}
+
+.nav-links li {
+    margin-right: 20px;
+}
+
+.nav-links li a {
+    color: #efebda;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffcc00; 
+}
+
+
+.carousel-container {
+    position: relative;
+    max-width: 800px; 
+    margin: 40px auto;
+    background-color: #600a0a;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    color: #efebda;
+}
+
+input[name="slider"] {
+    display: none;
+}
+
+.slides {
+    position: relative;
+    height: 450px; 
+}
+
+.carousel-slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.7s ease-in-out; 
+}
+
+
+#slide1:checked ~ .slides .slide1,
+#slide2:checked ~ .slides .slide2 {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.carousel-slide img {
+    width: 100%;
+    max-height: 350px; 
+    object-fit: cover; 
+    display: block;
+}
+
+.carousel-content {
+    padding: 15px 20px;
+    text-align: right;
+    color: #efebda;
+    min-height: 100px; 
+    display: flex; 
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.carousel-content h3 {
+    margin-top: 0;
+    color:#efebda;
+}
+
+.carousel-content span {
+    font-size: 16px;
+}
+
+.nav-buttons label {
+    cursor: pointer;
+    position: absolute;
+    top: 35%; 
+    transform: translateY(-50%);
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #efebda;
+    user-select: none;
+    transition: background-color 0.3s;
+    display: none;
+}
+.nav-buttons label:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.nav-buttons label.prev {
+    left: 15px;
+    z-index: 10;
+}
+
+.nav-buttons label.next {
+    right: 15px;
+    z-index: 10;
+}
+
+#slide1:checked ~ .nav-buttons label.prev:nth-of-type(1), 
+#slide1:checked ~ .nav-buttons label.next:nth-of-type(2), 
+#slide2:checked ~ .nav-buttons label.prev:nth-of-type(3), 
+#slide2:checked ~ .nav-buttons label.next:nth-of-type(4) { display: block; }
+
+.dots-container {
+    position: absolute;
+    bottom: 120px; 
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.dot {
+    cursor: pointer;
+    height: 14px;
+    width: 14px;
+    margin: 0 6px;
+    background-color: rgba(239, 235, 218, 0.6); 
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.dot:hover {
+    background-color: #ffcc00; 
+}
+
+#slide1:checked ~ .dots-container label[for="slide1"],
+#slide2:checked ~ .dots-container label[for="slide2"] {
+    background-color: #ffcc00; 
+}
+.footer {
+    background-color: #600a0a;
+    color: #efebda;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto; 
+}

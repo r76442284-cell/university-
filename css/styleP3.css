@@ -1,0 +1,199 @@
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #efebda; 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    direction: rtl; 
+}
+
+/* شريط التنقل */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #600a0a; 
+    padding: 10px 20px;
+    color: #efebda;
+    flex-wrap: wrap; /* ليصبح مرن على الشاشات الصغيرة */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-left: 10px; 
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center; 
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-links li {
+    margin-right: 20px;
+}
+
+.nav-links li a {
+    color: #efebda;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffcc00;
+}
+
+.nav-links .btn {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+/* المودال */
+.modal-content {
+    font-family: "Tahoma", sans-serif;
+}
+
+.modal-header.bg-primary {
+    background-color: #600a0a !important; 
+}
+
+.modal-header.bg-warning {
+    background-color: #ffcc00 !important;
+    color: #600a0a !important;
+}
+
+.modal-header.bg-warning .btn-close {
+    filter: invert(1);
+}
+
+.modal-body {
+    text-align: right;
+    color: #333; 
+}
+
+.modal-body .btn-primary {
+    background-color: #600a0a;
+    border-color: #600a0a;
+}
+
+.modal-body .btn-primary:hover {
+    background-color: #3e0606;
+    border-color: #3e0606;
+}
+
+.modal-body .btn-warning {
+    background-color: #ffcc00;
+    border-color: #ffcc00;
+    color: #600a0a;
+}
+
+.modal-body .btn-warning:hover {
+    background-color: #e6b800;
+    border-color: #e6b800;
+    color: #600a0a;
+}
+
+/* نموذج التسجيل */
+.registration-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: #600a0a;
+    color: #efebda;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: right;
+}
+
+.registration-container h2 {
+    text-align: center;
+    color: #efebda;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #efebda;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #efebda;
+    border-radius: 5px;
+    background-color: #efebda;
+    color: #333;
+    box-sizing: border-box; 
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #efebda;
+    color: #600a0a;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #ddd; 
+}
+
+/* الفوتر */
+.footer {
+    background-color: #600a0a;
+    color: #efebda;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* استجابة لجميع الشاشات */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+    .nav-links li {
+        margin: 5px 0;
+        width: 100%;
+        text-align: center;
+    }
+    .registration-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}

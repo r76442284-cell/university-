@@ -1,0 +1,197 @@
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #efebda;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    direction: rtl; 
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #600a0a;
+    padding: 10px 20px;
+    color: #efebda;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-left: 10px;
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-right: 20px;
+}
+
+.nav-links li a {
+    color: #efebda;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #ffcc00;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 450px;
+    margin: 40px auto;
+    background-color: #600a0a;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    color: #efebda;
+    height: auto;
+}
+
+input[name="slider"] {
+    display: none;
+}
+
+.slides {
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.carousel-slide {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+#slide1:checked ~ .slides .slide1,
+#slide2:checked ~ .slides .slide2,
+#slide3:checked ~ .slides .slide3,
+#slide4:checked ~ .slides .slide4 {
+    position: relative;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-bottom: 1px solid #efebda;
+    background-color: #efebda;
+}
+
+/* 🎥 تنسيق الفيديو داخل السلايدر */
+.carousel-slide video {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-bottom: 1px solid #efebda;
+    background-color: #efebda;
+}
+
+.carousel-content {
+    padding: 20px;
+    text-align: right;
+}
+
+details summary {
+    cursor: pointer;
+    color: #ffcc00;
+    text-decoration: underline;
+    list-style: none;
+    outline: none;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+details ul {
+    margin-top: 10px;
+    padding-right: 20px;
+    text-align: right;
+    list-style-type: disc;
+}
+
+details ul li {
+    margin: 5px 0;
+}
+
+.nav-buttons {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+}
+
+.nav-buttons label {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 24px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #efebda; 
+    user-select: none;
+    z-index: 10;
+    pointer-events: auto; 
+    opacity: 0;
+    transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-buttons label:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* منطق إظهار زر السابق */
+#slide1:checked ~ .nav-buttons label[for="slide4"].prev,
+#slide2:checked ~ .nav-buttons label[for="slide1"].prev,
+#slide3:checked ~ .nav-buttons label[for="slide2"].prev,
+#slide4:checked ~ .nav-buttons label[for="slide3"].prev {
+    right: 10px; 
+    opacity: 1;
+}
+
+/* منطق إظهار زر التالي */
+#slide1:checked ~ .nav-buttons label[for="slide2"].next,
+#slide2:checked ~ .nav-buttons label[for="slide3"].next,
+#slide3:checked ~ .nav-buttons label[for="slide4"].next,
+#slide4:checked ~ .nav-buttons label[for="slide1"].next {
+    left: 10px;
+    opacity: 1;
+}
+
+.footer {
+    background-color: #600a0a;
+    color: #efebda;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+}

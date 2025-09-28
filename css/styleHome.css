@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+
+html, body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: "Tahoma", sans-serif;
+  background-color: #efebda;
+  direction: rtl;
+  text-align: center;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #600a0a;
+  padding: 10px 20px;
+  color: #efebda;
+  flex-wrap: wrap;
+}
+
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 50px;
+  margin-left: 10px;
+}
+
+.store-name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links li a {
+  color: #efebda;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;
+}
+
+
+
+.carousel-image {
+  width: 75%;
+  margin-right: 150px;
+  overflow: hidden;
+}
+
+.carousel-image img {
+  width: 47%;
+  height: auto;
+  display: block;
+  max-width: 50%;
+  object-fit: contain;
+  margin: 0 auto; 
+}
+
+
+.carousel-content {
+  padding: 40px 20px;
+  background-color: #fff8e1;
+  color: #600a0a;
+  text-align: center;
+}
+
+.carousel-content h3 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.footer {
+    background-color: #600a0a;
+    color: #efebda;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+}

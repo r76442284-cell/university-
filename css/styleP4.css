@@ -1,0 +1,147 @@
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #efebda;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    direction: rtl;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #600a0a;
+    padding: 10px 20px;
+    color: #efebda;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-left: 10px;
+}
+
+.store-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-right: 20px;
+}
+
+.nav-links li a {
+    color: #efebda;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffcc00;
+}
+
+
+.contact-container {
+    background-color: #600a0a;
+    color: #efebda;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.contact-container h2 {
+    font-size: 2.2rem;
+    color: #efebda;
+    margin-bottom: 20px;
+}
+
+
+.contact-info {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 15px 0;
+    text-align: right;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    margin-left: 15px;
+    color: #ffcc00;
+}
+
+.info-item p {
+    font-size: 1.1rem;
+    margin: 0;
+    text-align: right;
+    color: #efebda;
+}
+
+
+.contact-link {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: #efebda;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #ffcc00;
+}
+
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.social-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #efebda;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: #ffcc00;
+}
+
+.social-link i {
+    font-size: 2.5rem;
+    margin-bottom: 0;
+}
+.footer {
+    background-color: #600a0a;
+    color: #efebda;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    position: relative;
+    z-index: 1;
+}
